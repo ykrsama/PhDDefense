@@ -16,7 +16,7 @@ title: "Projected reach in mediator mass and kinetic mixing"
 </div>
 <div class="method-panel tone-gold">
 <div class="panel-kicker">Projected sensitivity</div>
-<div class="eyebrow">8 GeV e⁺ · Baseline 1</div>
+<div class="eyebrow">8 GeV e⁺ · Baseline 1.0</div>
 <div class="big-number"><LaTeX formula="5.33\times10^{-13}" /></div>
 <p><LaTeX formula="\epsilon^2" /> at <LaTeX formula="m_{A^{\prime}}=90\,\mathrm{MeV}" /></p>
 <div class="rule"></div>

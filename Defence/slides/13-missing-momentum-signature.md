@@ -29,7 +29,6 @@ title: "The missing-momentum signature"
 </div>
 </div>
 
-<div class="takeaway">One tagged particle in, one soft recoil out: the missing momentum is the signal.</div>
 <div class="source">8 GeV electron sample, DarkSHINE simulation.</div>
 
 <!--

@@ -16,5 +16,5 @@ title: "Track finding and fitting"
 <!--
 Track finding associates strip measurements with a common trajectory. The finder ranks circle candidates and removes accepted hits before continuing. Track fitting estimates momentum and covariance using the magnetic field, material, measurement errors, energy loss and multiple scattering.
 
-The CDR plot shows relative momentum resolution versus beam energy for four to ten recoil-tracker layers. Multiple scattering worsens the resolution at low energies; small curvature and the available lever arm limit it at high energies. Six layers provide the Baseline 1 balance between tracking performance and material. The reconstructed momentum and track multiplicity enter the missing-momentum selection.
+The CDR plot shows relative momentum resolution versus beam energy for four to ten recoil-tracker layers. Multiple scattering worsens the resolution at low energies; small curvature and the available lever arm limit it at high energies. Six layers provide the Baseline 1.0 balance between tracking performance and material. The reconstructed momentum and track multiplicity enter the missing-momentum selection.
 -->

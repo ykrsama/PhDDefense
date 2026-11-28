@@ -9,9 +9,9 @@ const focus = computed(() => stages[Math.min($clicks.value, 3)] || '')
   <div class="detector-tour" :class="{ 'has-focus': focus }">
     <div class="detector-tour-visual"><PhysicsScene compact labels original :focus="focus" /></div>
     <div class="detector-tour-cards">
-      <div class="detector-tour-card" :class="{ active: focus === 'tracking' }"><h2 class="blue">Tracking</h2><p class="small">Tag the incoming particle.<br/>Measure recoil momentum and multiplicity.</p></div>
-      <div class="detector-tour-card" :class="{ active: focus === 'ecal' }"><h2 class="mint">ECAL</h2><p class="small">Measure electromagnetic energy.<br/>Resolve localized deposits.</p></div>
-      <div class="detector-tour-card" :class="{ active: focus === 'hcal' }"><h2 class="violet">HCAL</h2><p class="small">Veto neutral hadrons and penetrating muons.</p></div>
+      <div class="detector-tour-card" :class="{ active: focus === 'tracking' }"><h2 class="blue">Tracking system</h2><p class="small">Measure the track of the incident and recoil electrons.</p></div>
+      <div class="detector-tour-card" :class="{ active: focus === 'ecal' }"><h2 class="mint">Electromagnetic calorimeter</h2><p class="small">Measure the deposited energy of electron and photon</p></div>
+      <div class="detector-tour-card" :class="{ active: focus === 'hcal' }"><h2 class="violet">Hadronic calorimeter</h2><p class="small">Veto muon and hadron backgrounds.</p></div>
     </div>
   </div>
 </template>

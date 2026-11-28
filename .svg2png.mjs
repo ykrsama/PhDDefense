@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-chromium'
+const [src,out,size='1200'] = process.argv.slice(2)
+const b = await chromium.launch()
+const p = await b.newPage({viewport:{width:+size,height:+size}})
+await p.goto('file://'+src)
+await p.waitForTimeout(500)
+const el = await p.$('svg')
+if (el) await el.screenshot({path:out})
+else await p.screenshot({path:out})
+await b.close()

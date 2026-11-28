@@ -26,10 +26,10 @@ title: "Detector requirements for a missing-energy search"
 </div>
 </div>
 
-<div class="takeaway">Every number follows from the missing-momentum measurement — the next page gives the physics reason for each.</div>
+<div class="takeaway">All results in this dissertation use Baseline 1.0. A Baseline 1.6 design is being developed in parallel. Its reconstruction is still being developed, so the positron analysis uses Baseline 1.0; I will come back to this in the outlook.</div>
 
 <!--
 This table collects the detector requirements that drive the DarkSHINE design. The tagging tracker needs a hit precision below 10 micrometres and a momentum resolution below 2 percent at 8 GeV. The tungsten target is 0.1 radiation lengths, about 350 micrometres. The recoil tracker must cover 30 MeV to 2 GeV with the same hit precision. The LYSO calorimeter needs high granularity and precise electromagnetic energy measurement. The hadronic calorimeter needs a neutron veto inefficiency below 10 to the minus 5 above 2 GeV, and below 10 to the minus 3 at lower energies.
 
-These numbers are not a wish list. Each one is set by the physics of a missing-momentum search, and I will show the reason for each on the next page.
+These numbers are not a wish list. Each one follows from the measurement. The 2 percent momentum resolution protects the 4 GeV missing-momentum threshold from bremsstrahlung migration. The 0.1 radiation length target limits multiple scattering. The recoil tracker spans 30 MeV to 2 GeV because the signal recoil is soft. The 10 to the minus 5 neutron veto is set by the photonuclear neutron tail at 3 times 10 to the 14 electrons on target.
 -->

@@ -85,3 +85,79 @@ html.light .landscape-limit,html.light .why-card .kpi,html.light .req-card .req{
 .signature-row+.signature-row{margin-top:6px;font-size:13px}
 .signature-row .muted{color:var(--fg-2);font-size:11px}
 .signature-row .plus{color:var(--fg-2)}
+
+/* Merged dark-matter searches + mass-scales page. */
+.dm-search-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;height:296px;margin-top:4px}
+.dm-search-diagram{min-width:0}
+.dm-search-scales{min-width:0;height:340px;display:flex;flex-direction:column}
+.dm-search-scales .evidence{height:100%}
+
+/* Light-theme variants for the inline search-strategy diagram. */
+html.light .crossing text{fill:#33465e!important}
+html.light .crossing .sub{fill:#65768c!important}
+html.light .crossing .production{fill:#8c682f!important}
+html.light .crossing :is(.dm,.direct){fill:#004098!important}
+html.light .crossing .sm{fill:#b02936!important}
+html.light .crossing .indirect{fill:#635c89!important}
+html.light .crossing [stroke="#cbd6e5"],html.light .crossing path[stroke="#cbd6e5"]{stroke:#65768c!important}
+html.light .crossing [fill="#cbd6e5"]{fill:#65768c!important}
+
+/* Photo-only right columns for the three DM-search pages. */
+.probe.wide-photos{grid-template-columns:1.1fr 1fr}
+.probe-photos{height:338px;min-width:0}
+.probe-photos.two-col{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:center}
+.probe-photos.two-row{display:grid;grid-template-rows:1fr 1fr;gap:10px}
+.probe-photos.single{display:grid;grid-template-rows:1fr}
+.photo-tile{position:relative;margin:0;min-height:0;border-radius:8px;overflow:hidden;border:0;background:transparent}
+.photo-tile img{display:block;width:100%;height:100%}
+.photo-tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 9px 6px;font-size:9.5px;line-height:1.2;letter-spacing:.02em;color:#e7edf5;background:linear-gradient(180deg,transparent,rgba(6,12,22,.88));text-align:right}
+html.light .photo-tile{background:transparent!important}
+
+.probe-photos.two-col .photo-tile{aspect-ratio:1/1}
+.photo-tile img{object-fit:contain;object-position:center}
+
+/* Left-hand result plots: no white card in light mode. */
+#slide-content .slide-direct-detection .plot-mat,
+#slide-content .slide-indirect-detection .plot-mat,
+#slide-content .slide-collider-searches .plot-mat{background:transparent!important;box-shadow:none!important}
+html.dark #slide-content .slide-direct-detection .plot-mat,
+html.dark #slide-content .slide-indirect-detection .plot-mat,
+html.dark #slide-content .slide-collider-searches .plot-mat{background:#fff!important;box-shadow:none!important}
+
+/* Portal page: U(1)_D label card beside the Lagrangian card. */
+.portal-top{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;align-items:stretch;margin-bottom:18px}
+.portal-gauge-card{display:flex;align-items:center;justify-content:center;padding:12px 14px;border:1px solid var(--nju-line);border-left:2px solid var(--nju-amber);border-radius:6px;background:var(--card-bg);color:var(--nju-amber);font-size:19px;font-weight:600;line-height:1.2;text-align:center}
+.portal-gauge-card .katex{font-size:1em}
+.portal-top .formula-band{margin:0;display:flex;align-items:center;justify-content:center;padding:12px 18px}
+
+.dm-search-bullets{list-style:none;padding:0;margin:2px 0 12px;display:flex;flex-direction:column;gap:6px}
+.dm-search-bullets li{position:relative;padding-left:16px;margin:0!important;font-size:15.4px;line-height:1.34;color:var(--fg-1);display:block!important;list-style:none!important}
+.dm-search-bullets li::marker{content:''}
+.dm-search-bullets li::before{content:'';position:absolute;left:0;top:8px;width:5px;height:5px;background:var(--nju-blue);border-radius:1px}
+.dm-search-bullets .katex{font-size:1em}
+
+.probe.has-bullets{height:300px}
+.probe.has-bullets .probe-figure,.probe.has-bullets .probe-photos{height:300px}
+.slide-collider-searches .dm-search-bullets{margin:2px 0 10px;gap:5px}
+.slide-collider-searches .dm-search-bullets li{font-size:14.2px;line-height:1.32}
+
+/* SHINE beam benchmark: 2x2 numbers, then the collaboration bullets. */
+.slide-shine .beam-stats{display:grid;grid-template-columns:1fr 1fr;gap:9px 14px;padding-top:11px;border-top:1px solid var(--nju-line);margin:10px 0 2px}
+.slide-shine .beam-stats b{display:block;font-size:19px;line-height:1.1;font-weight:600;color:var(--nju-amber)}
+.slide-shine .beam-stats span{display:block;font-size:10.5px;line-height:1.28;color:var(--fg-1);margin-top:2px}
+.slide-shine .beam-stats span.beam-sub{font-size:9.3px;line-height:1.25;color:var(--fg-2);margin-top:1px}
+.slide-shine .rule{margin:10px 0 9px}
+.slide-shine .beam-bullets{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:5px}
+.slide-shine .beam-bullets li{position:relative;padding-left:13px;margin:0!important;font-size:12.2px;line-height:1.3;color:var(--fg-1);display:block!important;list-style:none!important}
+.slide-shine .beam-bullets li::marker{content:''}
+.slide-shine .beam-bullets li::before{content:'';position:absolute;left:0;top:7px;width:5px;height:5px;background:var(--nju-blue);border-radius:1px}
+
+/* Use the space that used to be reserved for a takeaway line. */
+.slide-shine .plot-large{height:350px}
+.slide-shine .columns{align-items:stretch}
+.slide-shine .method-panel{display:flex;flex-direction:column}
+
+/* Requirements page: keep the two-line takeaway clear of the table. */
+.slide-requirements .detector-requirements-table td,
+.slide-requirements .detector-requirements-table th{padding:9px 11px}
+.slide-requirements .takeaway{bottom:34px;font-size:16px;line-height:1.3}

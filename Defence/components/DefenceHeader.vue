@@ -6,9 +6,9 @@ const base = import.meta.env.BASE_URL
 const { isDark, toggleDark } = useDarkMode()
 </script>
 <template>
-  <header class="defence-identity" aria-label="Shanghai Jiao Tong University, Tsung-Dao Lee Institute; Xuliang Zhu, PhD Dissertation Pre-Defence">
+  <header class="defence-identity" aria-label="Shanghai Jiao Tong University, Tsung-Dao Lee Institute; Xuliang Zhu, PhD Dissertation Defence">
     <div class="defence-logos"><img :src="base+'branding/tdli-sjtu-'+(isDark?'white':'blue')+'.png'" alt="SJTU / Tsung-Dao Lee Institute"/><DarkshineLogo v-if="currentPage > 1" compact/></div>
-    <span>Xuliang Zhu <i/> PhD Dissertation Pre-Defence <button class="theme-toggle" :aria-label="isDark?'Switch to light theme':'Switch to dark theme'" :title="isDark?'Light theme':'Dark theme'" @click.stop="toggleDark()">{{ isDark?'☀':'☾' }}</button></span>
+    <span>Xuliang Zhu <i/> PhD Dissertation Defence <button class="theme-toggle" :aria-label="isDark?'Switch to light theme':'Switch to dark theme'" :title="isDark?'Light theme':'Dark theme'" @click.stop="toggleDark()">{{ isDark?'☀':'☾' }}</button></span>
   </header>
 </template>
 <style scoped>

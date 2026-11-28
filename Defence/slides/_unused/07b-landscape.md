@@ -18,7 +18,7 @@ title: "The invisible dark photon: where we stand"
 <div class="panel-kicker">Projected sensitivity</div>
 <h2>DarkSHINE at 90 MeV</h2>
 <div class="landscape-limit"><LaTeX formula="\epsilon^2=5.3\times10^{-13}" /></div>
-<p class="landscape-sub">90% CL · 8 GeV · 3×10¹⁴ POT · Baseline 1</p>
+<p class="landscape-sub">90% CL · 8 GeV · 3×10¹⁴ POT · Baseline 1.0</p>
 <ul class="landscape-facts">
 <li><b>Colliders</b> — BaBar: <LaTeX formula="\epsilon^2\gtrsim10^{-6}" /></li>
 <li><b>Missing energy</b> — NA64 e⁻: <LaTeX formula="\epsilon^2\gtrsim10^{-8}" /></li>

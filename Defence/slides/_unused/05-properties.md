@@ -10,7 +10,8 @@ title: "Dark-matter mass scales"
 
 # Dark-matter mass scales
 
-<div class="columns wide"><div class="chart-stage tone-blue plot-large"><Plot src="figures/constraints.svg" caption="Dark-matter mass constraints depend on the particle and cosmological model."/></div><div class=" copy"><div class="narrative-note tone-blue"><h2 class="blue">Observational requirements</h2><p>Long-lived on cosmological time scales.</p><p>Sufficiently cold to form the observed structures.</p></div><div class="narrative-note tone-gold"><h2 class="gold">Model-dependent bounds</h2><p>Statistics, thermal history and late energy injection determine the relevant limits.</p></div></div></div>
+<div class="columns wide"><div class="chart-stage tone-blue plot-large"><Plot src="figures/constraints.svg" /></div></div>
+
 <!--
 The figure summarises the dark-sector candidates and the mass ranges they occupy, from ultralight fields to WIMPs and primordial black holes.
 
