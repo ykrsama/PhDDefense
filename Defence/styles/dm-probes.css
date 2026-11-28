@@ -1,0 +1,87 @@
+/* DM-search probe pages: one real result plot, one real experiment, three short reads. */
+.probe{display:grid;grid-template-columns:1.5fr 1fr;gap:26px;height:338px;margin-top:4px;align-items:stretch}
+.probe-figure{margin:0;height:338px;display:flex;flex-direction:column;min-width:0}
+.probe-figure .evidence{height:100%}
+.probe-figure figcaption{font-size:11px;line-height:1.3;color:var(--fg-1);margin-top:6px;min-height:14px}
+.probe-side{display:flex;flex-direction:column;gap:12px;min-width:0;height:338px}
+.probe-photo{margin:0;position:relative;height:104px;border-radius:8px;overflow:hidden;border:1px solid var(--nju-line);background:#0a1422;flex:0 0 auto}
+.probe-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.probe-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 9px 5px;font-size:9.5px;line-height:1.2;letter-spacing:.02em;color:#e7edf5;background:linear-gradient(180deg,transparent,rgba(6,12,22,.88));text-align:right}
+.probe-points{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px}
+.probe-points li{position:relative;padding-left:14px;margin:0!important;font-size:13.2px!important;line-height:1.3!important;color:var(--fg-1);list-style:none!important;display:block!important}
+.probe-points li::marker{content:''}
+.probe-points li::before{content:'';position:absolute;left:0;top:7px;width:5px;height:1px;background:var(--panel-accent,#8bafe0)}
+.probe-points b{display:block;color:var(--fg-0);font-weight:600;font-size:13.2px!important;line-height:1.25!important;margin-bottom:1px}
+.probe-points .katex{font-size:1em}
+.probe-tag{position:absolute;right:9px;top:9px;z-index:2;font-size:9px;letter-spacing:.08em;color:#dbe7f4;background:rgba(8,16,28,.78);border:1px solid #ffffff30;border-radius:4px;padding:3px 6px}
+
+/* Dark-photon landscape page */
+.probe.landscape{grid-template-columns:1.12fr 1fr}
+.landscape-panel{display:flex;flex-direction:column;height:338px;padding:14px 16px;overflow:hidden;border:1px solid var(--nju-line);border-radius:8px;background:var(--card-bg)}
+.landscape-panel .panel-kicker{margin-bottom:8px}
+.landscape-panel h2{font-size:18px;line-height:1.2;margin:0 0 8px;color:var(--fg-0)}
+.landscape-limit{font-size:32px;line-height:1.05;color:var(--nju-amber);font-weight:500;letter-spacing:-.03em;margin:2px 0 2px}
+.landscape-limit .katex{font-size:.8em}
+.landscape-sub{font-size:12px;color:var(--fg-1);line-height:1.35;margin:0 0 10px}
+.landscape-facts{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:5px}
+.landscape-facts li{margin:0!important;padding:5px 0 0;border-top:1px solid var(--nju-line);font-size:12px!important;line-height:1.28!important;color:var(--fg-1);display:block!important}
+.landscape-facts b{color:var(--fg-0);font-weight:600}
+
+/* Why DarkSHINE page */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;height:255px;margin-top:6px}
+.why-card{display:flex;flex-direction:column;padding:16px 17px;border:1px solid var(--nju-line);border-radius:8px;background:var(--card-bg);min-width:0}
+.why-card .num{font-size:11px;letter-spacing:.12em;color:var(--nju-amber);margin-bottom:9px}
+.why-card h2{font-size:18px!important;line-height:1.18!important;margin:0 0 9px!important;color:var(--fg-0)!important}
+.why-card p{font-size:13.2px;line-height:1.36;color:var(--fg-1);margin:0}
+.why-card .kpi{margin-top:auto;padding-top:10px;border-top:1px solid var(--nju-line);font-size:27px;line-height:1.1;color:var(--nju-amber);font-weight:500;letter-spacing:-.02em}
+.why-card .kpi span{display:block;font-size:10.5px;color:var(--fg-1);letter-spacing:0;margin-top:4px;font-weight:400}
+.why-card .kpi .katex{font-size:.9em}
+.why-compare{display:flex;gap:0;margin-top:14px;border-top:1px solid var(--nju-line);border-bottom:1px solid var(--nju-line)}
+.why-compare>div{flex:1;padding:9px 12px;font-size:12px;line-height:1.35;color:var(--fg-1)}
+.why-compare>div+div{border-left:1px solid var(--nju-line)}
+.why-compare b{display:block;color:var(--fg-0);font-size:12.5px;margin-bottom:2px}
+.why-compare .me{background:rgba(206,171,110,.08)}
+.why-compare .me b{color:var(--nju-amber)}
+
+/* Requirement rationale page */
+.req-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;height:318px;margin-top:4px}
+.req-card{display:flex;flex-direction:column;padding:11px 15px;border:1px solid var(--nju-line);border-radius:8px;background:var(--card-bg);min-width:0}
+.req-card .req{font-size:11px;letter-spacing:.1em;color:var(--nju-amber);margin-bottom:7px}
+.req-card h2{font-size:16px!important;line-height:1.2!important;margin:0 0 5px!important;color:var(--fg-0)!important}
+.req-card p{font-size:12.4px;line-height:1.32;color:var(--fg-1);margin:0}
+.req-card .value{margin-top:auto;padding-top:6px;font-size:13.5px;color:var(--fg-0)}
+.req-card .value .katex{font-size:1em}
+
+
+/* The dark-theme gradient text clip breaks KaTeX inside the big result number. */
+html.dark .slidev-layout.slide-reach .method-panel .big-number{background-image:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#ceab6e!important;animation:none!important}
+.landscape-window{margin-top:auto;padding-top:11px;border-top:1px solid var(--nju-line)}
+.landscape-window b{display:block;color:var(--nju-amber);font-size:12px;letter-spacing:.02em;margin-bottom:3px}
+.landscape-window span{font-size:11.2px;line-height:1.35;color:var(--fg-1)}
+.landscape-window .katex{font-size:1em}
+
+
+/* Light-theme accents for the new pages. */
+html.light .why-compare .me{background:rgba(140,104,47,.09)!important}
+html.light .probe-photo{background:#e7edf5!important}
+html.light .landscape-limit,html.light .why-card .kpi,html.light .req-card .req{color:var(--nju-amber)!important}
+
+/* Missing-momentum signature page: a physics plot, the event topology, three short reads. */
+.signature{display:grid;grid-template-columns:356px minmax(0,1fr);gap:30px;height:338px;margin-top:4px}
+.signature-plot{height:338px;min-width:0;display:flex;flex-direction:column}
+.signature-plot .evidence{height:100%}
+.signature-plot figcaption{font-size:11px;line-height:1.3;color:var(--fg-1);margin-top:6px;min-height:14px}
+.signature-side{display:flex;flex-direction:column;gap:14px;min-width:0;height:338px}
+.signature-sketch{padding:11px 14px 12px;border:1px solid var(--nju-line);border-radius:8px;background:var(--card-bg)}
+.sketch-label{font-size:10px;letter-spacing:.1em;color:var(--nju-amber);margin-bottom:8px}
+.signature-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;line-height:1.3;color:var(--fg-1)}
+.signature-row .beam{color:var(--nju-blue);font-weight:600}
+.signature-row .target{padding:2px 7px;border:1px solid var(--nju-line);border-radius:4px;color:var(--fg-0)}
+.signature-row .recoil{color:var(--nju-blue);font-weight:600}
+.signature-row .darkstate{color:var(--nju-violet);font-style:italic}
+.signature-row .arrow{color:var(--fg-2)}
+.signature-sketch .formula-band{margin:10px 0 0;font-size:15px;padding:7px 12px}
+
+.signature-row+.signature-row{margin-top:6px;font-size:13px}
+.signature-row .muted{color:var(--fg-2);font-size:11px}
+.signature-row .plus{color:var(--fg-2)}
