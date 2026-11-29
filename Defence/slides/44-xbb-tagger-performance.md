@@ -10,7 +10,7 @@ title: "Xbb tagger performance"
 
 # Xbb tagger performance
 
-<p class="xbb-lead">The tagger is not characterized by one working point: its efficiency and mistag are functions of mass and flavor, and the calibration has to carry that dependence into analysis.</p>
+<p class="xbb-lead">The tagger is characterized by its efficiency and mistag are functions of mass and flavor, and the calibration has to carry that dependence into analysis.</p>
 
 <div class="xbb-main">
 <div class="xbb-left">
@@ -46,7 +46,6 @@ title: "Xbb tagger performance"
 </div>
 </div>
 
-<div class="takeaway">A response map, not a number: mass and flavor set both efficiency and mistag, and the CDI carries that map into analysis.</div>
 
 <!--
 This page is a summary of the ATLAS qualification task I did with Bingxuan Liu. Xbbv3 is a feed-forward NN tagger for large-R jets from X to bb. The key point is that the tagger cannot be summarized by a single working point: its response depends on the resonance mass and on the jet flavor.
