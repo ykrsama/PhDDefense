@@ -77,7 +77,7 @@ function getBasePath() {
 
 const baseUrl = getBasePath()
 
-const isThemedSvg = computed(() => /^(?:\/)?(?:figures|physics-output)\/.+\.svg$/i.test(props.src))
+const isThemedSvg = computed(() => /^(?:\/)?(?:figures|physics-output|plots)\/.+\.svg$/i.test(props.src))
 
 // Compute the correct src path with base URL
 const imageSrc = computed(() => {

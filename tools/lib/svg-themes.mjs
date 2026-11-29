@@ -74,7 +74,7 @@ export function themeSvg(source, mode) {
 
 export function prepareSvgThemes(deck) {
   let count = 0
-  for (const folder of ['figures','physics-output']) {
+  for (const folder of ['figures','physics-output','plots']) {
     const directory = join(deck, 'public', folder)
     if (!existsSync(directory)) continue
     for (const name of readdirSync(directory).filter(n => n.endsWith('.svg'))) {

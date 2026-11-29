@@ -265,3 +265,6 @@ html.dark #slide-content .slide-dsimu .plot-mat{background:#fff!important}
 .slide-biasing .bias-physics li{font-size:13.4px;line-height:1.38;margin:8px 0}
 .slide-biasing .bias-physics .formula-band{margin:8px 0}
 .slide-biasing .bias-rate-note{font-size:10.2px;line-height:1.3;color:var(--fg-1);margin:4px 0 0}
+
+/* 06c uses a themed SVG: white lines need the dark slide, not the white mat. */
+html.dark #slide-content .slide-indirect-detection .plot-mat{background:transparent!important;box-shadow:none!important}
