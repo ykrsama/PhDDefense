@@ -3,12 +3,12 @@ layout: default
 class: content-slide slide-biasing
 transition: fade
 clicks: 0
-title: "Rare-process biasing and physical normalisation"
+title: "Rare-process biasing and"
 ---
 
 <div class="eyebrow">Event simulation and reconstruction</div>
 
-# Rare-process biasing and physical normalisation
+# Rare-process biasing
 
 <div class="bias-physics"><section class="method-panel tone-gold"><div class="panel-kicker">01 | Enrich the physics of interest</div><h2>Choose process, material and energy</h2><ul><li>PN, EN or muon-pair production in the target / ECAL</li><li>Increase the selected interaction cross section above an energy threshold</li><li>Simulate secondary interactions, energy deposits and leakage</li></ul><div class="formula-band"><LaTeX formula="\frac{dn_1}{v\,dt}=-\langle\sigma\rangle n_1n_2" /></div>
 <div class="bias-defs">

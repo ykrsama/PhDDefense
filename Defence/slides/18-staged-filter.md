@@ -3,12 +3,12 @@ layout: default
 class: content-slide slide-staged-filter
 transition: fade
 clicks: 0
-title: "Generator-level filtering with staged Geant4 tracking"
+title: "Generator-level filtering"
 ---
 
 <div class="eyebrow">Event simulation and reconstruction</div>
 
-# Generator-level filtering for rare process
+# Generator-level filtering for rare process and biasing
 
 <div class="filter-flow"><FlowDiagram kind="filterCompact"/></div><div class="physics-decisions"><section class="tone-blue"><div class="section-label blue">Primary interaction</div><h2>Stage 0</h2><p>Select events <b>ElectronNuclear</b> on Target / ECAL (with cut on process energy).</p></section><section class="tone-gold"><div class="section-label gold">Rare secondary process</div><h2>Stage 0 + Stage 1</h2><p>Select <b>PhotonNuclear</b> on Target / ECAL and <b>GammaToMuPair</b> on Target / ECAL (with process energy cut).</p></section><section class="tone-mint"><div class="section-label mint">Visible shower energy</div><h2>Stage 2</h2><p>Used by Inclusive Truth Filter.</p></section></div>
 
