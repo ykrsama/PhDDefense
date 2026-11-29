@@ -2,7 +2,7 @@
 layout: default
 class: content-slide slide-detector
 transition: fade
-clicks: 3
+clicks: 4
 title: "DarkSHINE detector conceptual design Baseline 1.0"
 ---
 
@@ -11,6 +11,10 @@ title: "DarkSHINE detector conceptual design Baseline 1.0"
 # DarkSHINE detector conceptual design <span class="baseline-title">Baseline 1.0</span>
 
 <DetectorTour/>
+<div v-click="4" class="detector-extra">
+<h2 class="gold">Additional system</h2>
+<p>Readout electronics, trigger system, TDAQ, magnetic system (1.5 T), etc.</p>
+</div>
 <ResearchCallout :works="['bdr']"/>
 
 <!--

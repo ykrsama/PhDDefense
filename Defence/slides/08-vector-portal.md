@@ -3,7 +3,7 @@ layout: default
 class: content-slide slide-portal
 transition: fade
 clicks: 0
-title: "The dark photon as a vector portal"
+title: "Dark photon as a vector portal"
 ---
 
 <div class="eyebrow">Physics motivation and DarkSHINE</div>

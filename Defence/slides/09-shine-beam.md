@@ -3,7 +3,7 @@ layout: default
 class: content-slide slide-shine
 transition: fade
 clicks: 0
-title: "SHINE: an 8 GeV, MHz electron beam"
+title: "SHINE Facility"
 ---
 
 <div class="eyebrow">Physics motivation and DarkSHINE</div>

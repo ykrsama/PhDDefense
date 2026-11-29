@@ -3,11 +3,12 @@ import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 const { $clicks } = useSlideContext()
 const stages = ['', 'tracking', 'ecal', 'hcal']
-const focus = computed(() => stages[Math.min($clicks.value, 3)] || '')
+const isExtra = computed(() => ($clicks.value || 0) >= 4)
+const focus = computed(() => isExtra.value ? '' : (stages[Math.min($clicks.value, 3)] || ''))
 </script>
 <template>
-  <div class="detector-tour" :class="{ 'has-focus': focus }">
-    <div class="detector-tour-visual"><PhysicsScene compact labels original :focus="focus" /></div>
+  <div class="detector-tour" :class="{ 'has-focus': focus, 'is-extra': isExtra }">
+    <div class="detector-tour-visual"><PhysicsScene compact labels original :focus="focus" :animate-focus="isExtra" /></div>
     <div class="detector-tour-cards">
       <div class="detector-tour-card" :class="{ active: focus === 'tracking' }"><h2 class="blue">Tracking system</h2><p class="small">Measure the track of the incident and recoil electrons.</p></div>
       <div class="detector-tour-card" :class="{ active: focus === 'ecal' }"><h2 class="mint">Electromagnetic calorimeter</h2><p class="small">Measure the deposited energy of electron and photon</p></div>
@@ -26,5 +27,6 @@ const focus = computed(() => stages[Math.min($clicks.value, 3)] || '')
 .has-focus .detector-tour-card.active:nth-child(1) { color:#8bafe0 }
 .has-focus .detector-tour-card.active:nth-child(2) { color:#a5c2d1 }
 .has-focus .detector-tour-card.active:nth-child(3) { color:#bdbedd }
+.detector-tour.is-extra .detector-tour-card { opacity:.38; transform:none }
 @media (prefers-reduced-motion: reduce) { .detector-tour-card { transition:none } }
 </style>

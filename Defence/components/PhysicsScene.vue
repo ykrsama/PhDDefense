@@ -8,7 +8,7 @@ import { detectorGeometry as geometry } from '../utils/detectorGeometry.js'
 import { atomTimeline, outerElectronPosition, COLLISION_TIME, OUTGOING_DURATION, PARTICLE_SPEED, ORBIT_SPEED } from '../utils/atomTimeline.js'
 import { useNav, useSlideContext, useDarkMode } from '@slidev/client'
 import { clusterTimeline, CLUSTER_PERIOD } from '../utils/clusterTimeline.js'
-const props=withDefaults(defineProps<{scene?:string; persistent?:boolean; compact?:boolean; labels?:boolean; magnet?:boolean; original?:boolean; narrow?:boolean; focus?:string}>(),{scene:'detector',persistent:false,compact:false,labels:false,magnet:false,original:false,narrow:false,focus:''})
+const props=withDefaults(defineProps<{scene?:string; persistent?:boolean; compact?:boolean; labels?:boolean; magnet?:boolean; original?:boolean; narrow?:boolean; focus?:string;animateFocus?:boolean}>(),{scene:'detector',persistent:false,compact:false,labels:false,magnet:false,original:false,narrow:false,focus:'',animateFocus:false})
 const { isDark } = useDarkMode()
 const canvas=ref<HTMLCanvasElement>()
 const nav=useNav(); const state={t:5,yaw:-.56,pitch:.28,roll:.20,zoom:1,cx:620,cy:328};let ctx:CanvasRenderingContext2D|null=null,loop:any,camera:any
@@ -353,8 +353,8 @@ function setCamera(){
    }
   }
  }
- if(isStatic()||(props.compact&&!props.focus)||props.scene!=='detector'){Object.assign(state,target);draw();return}
- if(props.compact){camera=animate(state,{...target,duration:850,ease:'inOutCubic',onUpdate:draw});return}
+ if(isStatic()||(props.compact&&!props.focus&&!props.animateFocus)||props.scene!=='detector'){Object.assign(state,target);draw();return}
+ if(props.compact){camera=animate(state,{...target,duration:props.animateFocus?1400:850,ease:'inOutCubic',onUpdate:draw});return}
  // One deliberate establishing move, then a fixed diagonal hero composition.
  if(!props.persistent||n===1)Object.assign(state,{...target,yaw:.12,pitch:.10,roll:-.08,zoom:target.zoom*.55})
  camera=animate(state,{...target,duration:2800,ease:'outCubic',onUpdate:draw})

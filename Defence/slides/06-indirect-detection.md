@@ -3,7 +3,7 @@ layout: default
 class: content-slide slide-indirect-detection
 transition: fade
 clicks: 0
-title: "Indirect detection: annihilation and decay products"
+title: "Indirect detection"
 ---
 
 <div class="eyebrow">Physics motivation and DarkSHINE</div>

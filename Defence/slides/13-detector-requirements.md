@@ -3,12 +3,12 @@ layout: default
 class: content-slide slide-requirements
 transition: fade
 clicks: 0
-title: "Detector requirements for a missing-energy search"
+title: "Detector requirements"
 ---
 
 <div class="eyebrow">Physics motivation and DarkSHINE <BaselineBadge/></div>
 
-# Detector requirements for a missing-energy search
+# Detector requirements
 
 <div class="columns">
 <div>

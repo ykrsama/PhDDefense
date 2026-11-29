@@ -3,7 +3,7 @@ layout: default
 class: content-slide slide-direct-detection
 transition: fade
 clicks: 0
-title: "Direct detection: scattering Galactic dark matter"
+title: "Direct detection"
 ---
 
 <div class="eyebrow">Physics motivation and DarkSHINE</div>

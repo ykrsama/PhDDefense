@@ -3,7 +3,7 @@ layout: default
 class: content-slide slide-collider-searches
 transition: fade
 clicks: 0
-title: "LHC searches: dark photons"
+title: "Colliders"
 ---
 
 <div class="eyebrow">Physics motivation and DarkSHINE</div>

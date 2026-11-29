@@ -107,3 +107,6 @@
 .slide-requirements .columns{align-items:center}
 .slide-requirements .plot-mid{height:341px}
 .slide-requirements .physics-scene.compact canvas{object-fit:contain}
+
+/* Inline emphasis inside event fields: bold only, never change size or display. */
+.event-field strong{font-weight:600;color:inherit;font-size:inherit;display:inline;margin:0}

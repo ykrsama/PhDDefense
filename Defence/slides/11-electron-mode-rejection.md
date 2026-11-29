@@ -3,16 +3,18 @@ layout: default
 class: content-slide slide-baseline
 transition: fade
 clicks: 0
-title: "Electron-mode signal and background rejection"
+title: "Experimental approach"
 ---
 
 <div class="eyebrow">Physics motivation and DarkSHINE <BaselineBadge/></div>
 
-# Electron-mode signal and background rejection
+# Experimental approach
 
-<div class="columns "><div class="method-panel tone-blue"><div class="panel-kicker"><span class="ordinal">Signal</span>Electron beam</div><FeynmanDiagram mode="brem" charge="-"/><div class="formula-band"><LaTeX formula="e^-N\to e^-NA^{\prime},\quad A^{\prime}\to\chi\bar\chi" /></div><p class="small">One soft recoil electron with substantial missing energy and momentum.</p></div><div class="method-panel tone-gold"><div class="panel-kicker"><span class="ordinal">Selection</span>Visible vetoes</div><h2 class="gold">Measurements used together</h2><ul><li>Exactly one incident particle</li><li>A recoil carrying less momentum</li><li>Low electromagnetic energy</li><li>No significant hadronic or muon activity</li></ul><div class="rule"></div><p class="small muted">Hard bremsstrahlung is abundant. Rare photonuclear, electronuclear and muon-pair processes can leave poorly measured energy.</p></div></div><div class="takeaway">The sensitivity is controlled by the rare surviving tails of Standard Model interactions.</div>
+<div class="detection-principle"><span class="principle-title">Energy + Momentum loss detection</span><span class="principle-line">Synergy of high precision tracking and calorimetry</span></div>
+
+<div class="columns "><div class="method-panel tone-blue"><div class="panel-kicker"><span class="ordinal">Signal</span>dark bremsstrahlung</div><FeynmanDiagram mode="brem" charge="-"/><div class="formula-band"><LaTeX formula="e^-N\to e^-NA^{\prime},\quad A^{\prime}\to\chi\bar\chi" /></div></div><div class="method-panel tone-blue hierarchy-right"><div class="panel-kicker"><span class="ordinal">Background</span>production rates</div><div class="chart-stage plot-mid"><Plot src="figures/DEF-374.png" /></div></div></div>
 <ResearchCallout :works="['prospects']"/>
 
 <!--
-In electron mode, dark bremsstrahlung produces a dark photon that decays invisibly, together with a recoil electron carrying only part of the beam energy. Ordinary bremsstrahlung can also leave a soft electron, but the photon normally deposits its energy in the ECAL. Rare photonuclear and muon-pair processes can transfer that energy to hadrons or muons, or send it outside the detector acceptance. I combine the measured momentum, electromagnetic energy and HCAL veto to reject these events.
+In electron mode, dark bremsstrahlung produces a dark photon that decays invisibly, together with a recoil electron carrying only part of the beam energy. Ordinary bremsstrahlung can also leave a soft electron, but the photon normally deposits its energy in the ECAL. Rare photonuclear and muon-pair processes can transfer that energy to hadrons or muons, or send it outside the detector acceptance. I combine the measured momentum, electromagnetic energy and HCAL veto to reject these events. On the right is the Standard Model background hierarchy. Hard bremsstrahlung produces a recoil electron and an energetic photon. The rarer photonuclear and muon-pair branches put energy into hadrons or muons, so the HCAL veto is essential. Muon pairs are rejected; the surviving photonuclear and electronuclear tails set the main background. The signal is defined by both energy and momentum loss: high-precision tracking measures the recoil momentum, while the calorimeters measure the energy. Using them together is what suppresses the rare tails.
 -->

@@ -23,7 +23,6 @@ title: "Projected reach in mediator mass and kinetic mixing"
 <ul class="small" style="margin:0;padding-left:1.1em;line-height:1.45">
 <li><b>NA64 e⁻</b> — missing energy, <LaTeX formula="\epsilon^2\gtrsim10^{-8}" /></li>
 <li><b>BaBar</b> — <LaTeX formula="e^+e^-\to\gamma A^{\prime}" />, <LaTeX formula="\epsilon^2\gtrsim10^{-6}" /></li>
-<li><b>LDMX</b> (projected) — electron missing momentum</li>
 </ul>
 </div>
 </div>

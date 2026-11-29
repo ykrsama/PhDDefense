@@ -3,12 +3,12 @@ layout: default
 class: content-slide slide-likelihood
 transition: fade
 clicks: 0
-title: "Combined statistical interpretation"
+title: "Limit setting"
 ---
 
 <div class="eyebrow">Positron-beam-mode analysis</div>
 
-# Combined statistical interpretation
+# Limit setting
 
 <div class="panel-kicker" style="margin-bottom:6px;color:#bdbedd"><span class="ordinal">01</span>Build the signal prediction</div>
 <div class="formula-band" style="font-size:24px"><LaTeX formula="s_i=\sum_cN_{\mathrm{prod},c}\eta_{ic},\qquad \mu\simeq\frac{\epsilon^2}{\epsilon_{\mathrm{ref}}^2}" /></div>
